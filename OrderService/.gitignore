@@ -1,0 +1,19 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+.idea
+/src/.vs
+bin/
+obj/
+Debug/
+Release/
+/Coverage
+/src/CodeCoverage
+/src/TestResults
+*.jfm
+*.dbmdl
+*.user
+/.github
+/.vscode
